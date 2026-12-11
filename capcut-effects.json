@@ -1,0 +1,136 @@
+{
+  "schema": 1,
+  "revision": 2,
+  "effects": [
+    {
+      "kind": "video_effect",
+      "resource_id": "7399465317946264838",
+      "name": "White Flash"
+    },
+    {
+      "kind": "video_effect",
+      "resource_id": "7488146934104952081",
+      "name": "3 Step Zoom"
+    },
+    {
+      "kind": "video_effect",
+      "resource_id": "7399467795173477638",
+      "name": "4K HDR"
+    },
+    {
+      "kind": "video_effect",
+      "resource_id": "7507110964391709968",
+      "name": "Camera Shake"
+    },
+    {
+      "kind": "video_effect",
+      "resource_id": "7627058576745303317",
+      "name": "Color Dust"
+    },
+    {
+      "kind": "video_effect",
+      "resource_id": "7671181963260103952",
+      "name": "Dust Flicker"
+    },
+    {
+      "kind": "video_effect",
+      "resource_id": "7681290938743966996",
+      "name": "Dust Noise"
+    },
+    {
+      "kind": "video_effect",
+      "resource_id": "7681172902049271041",
+      "name": "Film Grain"
+    },
+    {
+      "kind": "video_effect",
+      "resource_id": "7399469925556833541",
+      "name": "Gold Dust"
+    },
+    {
+      "kind": "video_effect",
+      "resource_id": "7668647238926699797",
+      "name": "Grid Grain"
+    },
+    {
+      "kind": "video_effect",
+      "resource_id": "7664891181456706833",
+      "name": "Neon Lightning"
+    },
+    {
+      "kind": "video_effect",
+      "resource_id": "7604440688612166930",
+      "name": "Slam Zoom"
+    },
+    {
+      "kind": "video_effect",
+      "resource_id": "7514843153279503632",
+      "name": "Speed Lightning"
+    },
+    {
+      "kind": "video_effect",
+      "resource_id": "7668651223628680466",
+      "name": "Stardust Frame"
+    },
+    {
+      "kind": "transition",
+      "resource_id": "7682999489493241095",
+      "name": "Flash Wave"
+    },
+    {
+      "kind": "transition",
+      "resource_id": "7607661645040553234",
+      "name": "Burning Wipe"
+    },
+    {
+      "kind": "transition",
+      "resource_id": "7641531136644009237",
+      "name": "Blur Wipe"
+    },
+    {
+      "kind": "transition",
+      "resource_id": "7610960276355091717",
+      "name": "Blur Zoom"
+    },
+    {
+      "kind": "transition",
+      "resource_id": "7646767178624077063",
+      "name": "Blurry Slide"
+    },
+    {
+      "kind": "transition",
+      "resource_id": "7656726974429449492",
+      "name": "Light Fade"
+    },
+    {
+      "kind": "transition",
+      "resource_id": "7662674743736257799",
+      "name": "Panel Fade"
+    },
+    {
+      "kind": "transition",
+      "resource_id": "7488162268937456897",
+      "name": "Pull Blur"
+    },
+    {
+      "kind": "transition",
+      "resource_id": "7673054374695914760",
+      "name": "Shake Fade"
+    },
+    {
+      "kind": "transition",
+      "resource_id": "7611324793517853960",
+      "name": "Slide Zoom"
+    },
+    {
+      "kind": "transition",
+      "resource_id": "7497676149984628029",
+      "name": "Zoom Burn"
+    },
+    {
+      "kind": "transition",
+      "resource_id": "7488157742956350737",
+      "name": "Zoom Swipe"
+    }
+  ]
+}
